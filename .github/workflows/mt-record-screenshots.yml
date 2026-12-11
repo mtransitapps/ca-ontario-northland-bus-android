@@ -56,8 +56,6 @@ jobs:
 
       - name: MT setup
         uses: mtransitapps/gh-actions/.github/actions/setup@v1.5.1
-        with:
-          gradle-warm: true
 
       - name: MT read sdk-target from gradle/libs.versions.toml
         id: sdk-target

@@ -128,8 +128,6 @@ jobs:
       - name: MT setup
         id: mt-setup
         uses: mtransitapps/gh-actions/.github/actions/setup@v1.5.1
-          with:
-            gradle-warm: true
 
       - name: MT enable app release
         run: |
